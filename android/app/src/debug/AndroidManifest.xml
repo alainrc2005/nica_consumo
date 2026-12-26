@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+      NicaConsumo no declara INTERNET ni en debug ni en profile: la aplicación
+      nunca abre conexiones de red (el hot reload de Flutter no está disponible).
+    -->
+</manifest>

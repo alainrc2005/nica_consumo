@@ -1,0 +1,3 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sin permiso INTERNET (ver debug/AndroidManifest.xml). -->
+</manifest>
